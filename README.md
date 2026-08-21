@@ -66,7 +66,7 @@ During this project, I practiced and improved my understanding of:
 - Modular Programming
 - Game Logic Design
 - User Interaction
-- Python Best Practices
+- Python programming concepts
 
 ---
 
